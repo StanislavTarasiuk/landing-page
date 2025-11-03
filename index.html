@@ -1,130 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Figmaland – Business Landing Page</title>
   </head>
   <body>
-    <!-- HEADER -->
-    <header>
+    <!-- HERO -->
+    <section id="home">
       <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Product</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
         <div>FIGMA LAND</div>
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#product">Product</a></li>
-          <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <ul>
-          <li><a href="#">Tw</a></li>
-          <li><a href="#">Fb</a></li>
-          <li><a href="#">Ig</a></li>
+          <li><a href="#">Twiter</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Linkedin</a></li>
         </ul>
       </nav>
-    </header>
-
-    <!-- HERO -->
-    <section id="home" aria-labelledby="hero-title">
-      <h1 id="hero-title">The best products start with Figma</h1>
+      <h1>The best products start with Figma</h1>
       <p>
         Most calendars are designed for teams. Slate is designed for
         freelancers.
       </p>
-      <div>
-        <a href="#features">Try For Free</a>
-        <a href="#features">Learn More</a>
-      </div>
+      <a href="#">Try For Free</a>
     </section>
 
     <!-- FEATURES (intro + grid of four) -->
-    <section id="features" aria-labelledby="features-title">
-      <h2 id="features-title">Features</h2>
+    <section id="features">
+      <h2>Features</h2>
       <p>
         Most calendars are designed for teams. Slate is designed for
         freelancers.
       </p>
       <ul>
         <li>
-          <article>
-            <h3>OpenType features & Variable fonts</h3>
-            <p>
-              Slate helps you see how many more days you need to work to reach
-              your financial goal.
-            </p>
-          </article>
+          <h3>OpenType features & Variable fonts</h3>
+          <p>
+            Slate helps you see how many more days you need to work to reach
+            your financial goal.
+          </p>
         </li>
         <li>
-          <article>
-            <h3>Design with real data</h3>
-            <p>
-              Slate helps you see how many more days you need to work to reach
-              your financial goal.
-            </p>
-          </article>
+          <h3>Design with real data</h3>
+          <p>
+            Slate helps you see how many more days you need to work to reach
+            your financial goal.
+          </p>
         </li>
         <li>
-          <article>
-            <h3>Fastest way to take action</h3>
-            <p>
-              Slate helps you see how many more days you need to work to reach
-              your financial goal.
-            </p>
-          </article>
+          <h3>Fastest way to take action</h3>
+          <p>
+            Slate helps you see how many more days you need to work to reach
+            your financial goal.
+          </p>
         </li>
       </ul>
     </section>
 
-    <!-- VIDEO PREVIEW -->
-    <section id="video" aria-labelledby="video-title">
-      <h2 id="video-title">Product video</h2>
+    <!-- VIDEO PRODUCT -->
+    <section id="video">
       <figure>
-        <img src="" alt="Product video preview" />
-        <figcaption>Watch how Slate works</figcaption>
+        <video controls poster="cover.jpg">
+          <source src="demo.mp4" type="video/mp4" />
+        </video>
       </figure>
     </section>
 
     <!-- FEATURED BLOCK -->
     <section id="futered-block">
       <div>
-        <h3 id="futered-block-title">Fastest way to organize</h3>
+        <h2>Fastest way to organize</h2>
         <p>
           Most calendars are designed for teams. Slate is designed for
           freelancers.
         </p>
         <a href="#">Try For Free</a>
       </div>
-      <figure>
-        <img src="" alt="Organize illustration" />
-      </figure>
-    </section>
-
-    <section id="prototyping" aria-labelledby="prototyping-title">
-      <figure>
-        <img
-          src="https://via.placeholder.com/600x360"
-          alt="Prototyping illustration"
-        />
-      </figure>
       <div>
-        <h3 id="prototyping-title">Lightning fast prototyping</h3>
-        <p>
-          Slate helps you see how many more days you need to work to reach your
-          financial goal.
-        </p>
-        <a href="#contact">Learn More</a>
+        <img src="" alt="Organize illustration" />
       </div>
     </section>
 
     <!-- NEWSLETTER -->
     <section id="newsletter">
-      <figure>
-        <img src="" alt="Newsletter illustration" />
-      </figure>
       <div>
-        <h3>At your fingertips</h3>
+        <img src="" alt="Newsletter illustration" />
+      </div>
+      <div>
         <p>Lightning fast prototyping</p>
+        <h2>At your fingertips</h2>
         <p>Subscribe to our Newsletter</p>
         <p>Available exclusively on Figmaland</p>
         <form>
@@ -135,8 +103,8 @@
     </section>
 
     <!-- PARTNERS -->
-    <section id="partners" aria-labelledby="partners-title">
-      <h2 id="partners-title">Partners</h2>
+    <section id="partners">
+      <h2>Partners</h2>
       <p>
         Most calendars are designed for teams. Slate is designed for
         freelancers.
@@ -155,17 +123,25 @@
     </section>
 
     <!-- TESTIMONIALS -->
-    <section id="testimonials" aria-labelledby="testimonials-title">
-      <h2 id="testimonials-title">Testimonials</h2>
+    <section id="testimonials">
+      <h2>Testimonials</h2>
+      <img src="" alt="Logo IBM" />
       <p>
         Most calendars are designed for teams. Slate is designed for freelancers
         who want a simple way to plan their schedule.
       </p>
+      <div>
+        <img src="" alt="User Avatar" />
+        <div>
+          <p>Organize across</p>
+          <p>Ui designer</p>
+        </div>
+      </div>
       <a href="#">More Testimonials</a>
     </section>
 
     <!-- PRICING -->
-    <section id="pricing" aria-labelledby="pricing-title">
+    <section id="pricing">
       <h2 id="pricing-title">Pricing</h2>
       <p>
         Most calendars are designed for teams. Slate is designed for
@@ -173,56 +149,50 @@
       </p>
       <ul>
         <li>
-          <article>
-            <h3>FREE</h3>
-            <p>Organize across all apps by hand</p>
-            <p>0$ / Per Month</p>
-            <ul>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-            </ul>
-            <button type="button">Order Now</button>
-          </article>
+          <h3>FREE</h3>
+          <p>Organize across all apps by hand</p>
+          <p>0$ / Per Month</p>
+          <ul>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+          </ul>
+          <button type="button">Order Now</button>
         </li>
         <li>
-          <article>
-            <h3>STANDARD</h3>
-            <p>Organize across all apps by hand</p>
-            <p>10$ / Per Month</p>
-            <ul>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-            </ul>
-            <button type="button">Order Now</button>
-          </article>
+          <h3>STANDARD</h3>
+          <p>Organize across all apps by hand</p>
+          <p>10$ / Per Month</p>
+          <ul>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+          </ul>
+          <button type="button">Order Now</button>
         </li>
         <li>
-          <article>
-            <h3>BUSINESS</h3>
-            <p>Organize across all apps by hand</p>
-            <p>99$ / Per Month</p>
-            <ul>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-              <li>Pricing Feature</li>
-            </ul>
-            <button type="button">Order Now</button>
-          </article>
+          <h3>BUSINESS</h3>
+          <p>Organize across all apps by hand</p>
+          <p>99$ / Per Month</p>
+          <ul>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+            <li>Pricing Feature</li>
+          </ul>
+          <button type="button">Order Now</button>
         </li>
       </ul>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact Us</h2>
+    <section id="contact">
+      <h2>Contact Us</h2>
       <p>
         Most calendars are designed for teams. Slate is designed for
         freelancers.
@@ -252,14 +222,11 @@
               >
             </li>
           </ul>
-          <figure>
-            <img src="https://via.placeholder.com/360x240" alt="Map preview" />
-            <figcaption>Our location</figcaption>
-          </figure>
+          <img src="" alt="Map preview" />
           <ul>
-            <li><a href="#">Tw</a></li>
-            <li><a href="#">Fb</a></li>
-            <li><a href="#">Ig</a></li>
+            <li><a href="#">Twiter</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Linkedin</a></li>
           </ul>
         </div>
       </div>
@@ -267,29 +234,44 @@
 
     <!-- FOOTER -->
     <footer>
-      <nav>
+      <div>
         <ul>
           <li><strong>Pages</strong></li>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#product">Product</a></li>
-          <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Product</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
         </ul>
         <ul>
-          <li><strong>Trending</strong></li>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#partners">Partners</a></li>
-          <li><a href="#testimonials">Testimonials</a></li>
+          <li><strong>Tomothy</strong></li>
+          <li><a href="#">Eleanor Edwards</a></li>
+          <li><a href="#">Ted Robertson</a></li>
+          <li><a href="#">Annette Russell</a></li>
+          <li><a href="#">Jannie Mackinney</a></li>
+          <li><a href="#">Gloria Richards</a></li>
         </ul>
         <ul>
-          <li><strong>Social</strong></li>
-          <li><a href="#">Twitter</a></li>
-          <li><a href="#">Facebook</a></li>
-          <li><a href="#">Instagram</a></li>
+          <li><strong>Jane Black</strong></li>
+          <li><a href="#">Philip Jones</a></li>
+          <li><a href="#">Product</a></li>
+          <li><a href="#">Coileen Russell</a></li>
+          <li><a href="#">Narvin Hawkins</a></li>
+          <li><a href="#"></a>Bruce Simmmons</li>
         </ul>
-      </nav>
-      <p>© Figmaland</p>
+        <div>
+          <div>
+            <p>7480 Mockingbird Hill undefined</p>
+            <p>(239) 55-0108</p>
+          </div>
+          <ul>
+            <li><strong>Social</strong></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
     </footer>
   </body>
 </html>

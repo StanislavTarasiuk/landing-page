@@ -3,34 +3,32 @@
 У цій папці розміщено статичну landing page, зібрану лише на чистому HTML (без CSS і JavaScript). Головний документ — `index.html`. Він описує багатосекційну маркетингову сторінку за мотивами дизайну Figmaland.
 
 ### Що таке `index.html`
-`index.html` — це семантичний і доступний HTML‑документ, який структурує landing page на зрозумілі орієнтири: Header, Hero, Features, media preview, promo blocks, Newsletter, Partners, Testimonials, Pricing, Contact та Footer. Стилі та інтерактивність навмисно відсутні, щоб розмітка була максимально прозорою й портативною.
+`index.html` — це семантичний HTML‑документ, який структурує landing page на зрозумілі блоки: Hero (з топ‑навігацією), Features, media preview (відео), promo block, Newsletter, Partners, Testimonials, Pricing, Contact та Footer. Стилі та JavaScript відсутні, розмітка зрозуміла й портативна.
 
 ### Загальна структура (зверху → вниз)
 - `<!doctype html>` + `<html lang="en">` — корінь документа
-- `<head>`: кодування, в’юпорт, заголовок сторінки
+- `<head>`: заголовок сторінки
 - `<body>`
-  - `<header>` → головна навігація
-  - `#home` → Hero‑заголовок і CTA
-  - `#features` → вступ + список Features і окремий підрозділ “Fastest way to organize” (поза списком)
-  - `#video` → media preview продуктового відео (зображення + підпис)
-  - `#prototyping` → чергування ілюстрації та тексту про швидке прототипування
+  - `#home` (Hero) → верхня навігація, заголовок і CTA
+  - `#features` → вступ + список Features (3 пункти)
+  - `#video` → media preview у вигляді `<video>` всередині `figure`
+  - `#futered-block` → окремий promo block “Fastest way to organize”
   - `#newsletter` → Newsletter форма
   - `#partners` → список Partners/логотипів
-  - `#testimonials` → Testimonials CTA
+  - `#testimonials` → заголовок, логотип компанії, картка користувача і CTA
   - `#pricing` → три Pricing плани
-  - `#contact` → Contact форма + контакти + карта + соцмережі
+  - `#contact` → Contact форма + контакти (список) + карта‑зображення + соцмережі
   - `<footer>` → Footer‑навігація та копірайт
 
 Кожна секція має власний `id` для внутрішньої навігації з меню шапки та футера.
 
 ### Оперні точки та структурні елементи
-- `header`, `nav` (із `aria-label`): головна та футерна навігації
-- `section` (із `id`, `aria-labelledby`): логічні блоки контенту
+- `nav`: верхня навігація в межах Hero
+- `section` (із `id`): логічні блоки контенту
 - `h1`–`h3`: ієрархія заголовків
 - `footer`: нижня частина сайту
-- `address`: поштова адреса та контакти (у секції Contact)
-- `figure` + `img` + `figcaption`: media preview (відео, карта)
-- `blockquote`/`cite` (було в попередній версії): для цитованих Testimonials; можна повернути за потреби
+- `figure` + `video` + `source` + `figcaption`: media preview (продуктове відео)
+- Інші елементи: `a`, `div`, `p`, `ul`, `li`, `img`, `form`, `label`, `input`, `button`, `strong`
 
 ### Списки та групування
 - `ul`/`li`: меню навігації, список Features, Partners, контейнер Pricing, список контактної інформації
@@ -46,47 +44,38 @@
 - Контактні посилання: `mailto:` і `tel:`
 - Заглушки на зовнішні/соціальні посилання (Twitter/Facebook/Instagram)
 
-### Примітки з доступності (a11y)
-- `aria-label` для навігацій та списків соціальних лінків
-- `aria-labelledby` пов’язує заголовки секцій з контейнерами
-- Описовий `alt` для зображень (заміни плейсхолдери на реальні активи)
-- Підписані поля форм (`label for`)
-
 ### Деталі блоків
 - `header > nav`:
   - Назва бренду і головне меню (`Home`, `Product`, `Pricing`, `About`, `Contact`)
   - Додатковий список соцмереж
 - `#home` (Hero):
-  - Головний заголовок (`h1`), підзаголовок і дві `CTA` (`Try For Free`, `Learn More`)
+  - Верхня навігація (меню + соціальні лінки), головний заголовок (`h1`) і `CTA` (“Try For Free”)
 - `#features`:
   - Заголовок секції (`h2`) і вступний абзац
-  - Список Features (`ul.feature-list`) із трьох пунктів: OpenType features, Design with real data, Fastest way to take action
-  - Окремий підрозділ `#organize` (поза списком): “Fastest way to organize” з текстом та ілюстрацією
+  - Список Features (3 пункти): OpenType features, Design with real data, Fastest way to take action
 - `#video`:
-  - Заголовок і `figure` з media preview та `figcaption`
-- `#prototyping`:
-  - Promo‑блок із ілюстрацією та описом швидкого прототипування
+  - `figure` з `<video controls poster>` і одним або кількома `<source>`; можна додати `figcaption`
 - `#newsletter`:
-  - Невелика Newsletter‑форма: поле email + кнопка
+  - Зображення‑ілюстрація, підзаголовок/заголовок і Newsletter‑форма (email + кнопка)
 - `#partners`:
   - Заголовок, вступ і список Partners (можна замінити на логотипи)
 - `#testimonials`:
-  - Заголовок, короткий опис і посилання “More Testimonials”
+  - Заголовок, логотип компанії, картка користувача (аватар + підпис) і “More Testimonials”
 - `#pricing`:
-  - Заголовок, вступ і три `article`: FREE, STANDARD, BUSINESS
+  - Заголовок, вступ і три плани: FREE, STANDARD, BUSINESS
   - Кожен план містить опис, price text, список можливостей (`ul`) і кнопку замовлення
 - `#contact`:
   - Ліворуч: форма (ім’я, email, повідомлення)
-  - Праворуч: контакти (адреса, телефон, email), карта та соцмережі
+  - Праворуч: контакти (списком), карта як зображення та соцмережі
 - `footer`:
   - Три колонки навігації (Pages, Trending, Social) і копірайт
 
 ### Перелік тегів (за категоріями)
 - Документ: `html`, `head`, `meta`, `title`, `body`
-- Оперні точки: `header`, `nav`, `section`, `footer`
+- Оперні точки: `nav`, `section`, `footer`
 - Заголовки/текст: `h1`, `h2`, `h3`, `p`, `strong`, `cite` (за потреби для цитат)
 - Групування: `ul`, `li`, `div`
-- Медіа: `figure`, `img`, `figcaption`
+- Медіа: `figure`, `img`, `video`, `source`, `figcaption`
 - Форми: `form`, `label`, `input`, `textarea`, `button`
 - Контакти/посилання: `address`, `a` (`mailto:`, `tel:`, внутрішні якорі)
 
